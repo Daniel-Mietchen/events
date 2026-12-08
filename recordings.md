@@ -101,6 +101,7 @@ Most of my talks are [in English](recordings.md#in-english), and for those that 
 
 ## In German
 
+* 2026-12-02, online: "Semantische Technologien als Grundlage neuer Biodiversitäts-Monitoringmethoden" &mdash; ([slides](https://doi.org/10.5281/zenodo.24077280) / [video](https://www.youtube.com/watch?v=jJKuwnhI87E))
 * 2024-05-22, Berlin: "Wissensgraphen: Biodiversität aus neuen Blickwinkeln" &mdash; [video recording](https://youtu.be/l2cYtCxipK4)
 * 2017-09-12, Brussels: [WikiStammtisch Episode 0070 Wikimania 2017 Review](http://wikistammtisch.org/wikistammtisch-episode-0070-wikimania-2017-review/) (group interview as part of a podcast series; more details [here](https://wikimania2017.wikimedia.org/wiki/User:Daniel_Mietchen))
 * 2015-12-03, Vienna: [Open research, peer review and the role of funders](https://github.com/Daniel-Mietchen/events/blob/master/Open-Science-Jetzt-Vienna-2015.md)
